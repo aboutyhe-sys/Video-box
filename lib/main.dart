@@ -35,13 +35,13 @@ class VideoBoxApp extends StatelessWidget {
           secondary: _goldLight,
           surface: _card,
         ),
-        appBarTheme: const AppBarTheme(
+        appBarTheme: const AppBarThemeData(
           backgroundColor: _bg,
           foregroundColor: _goldLight,
           centerTitle: true,
         ),
         cardTheme: const CardThemeData(color: _card),
-        inputDecorationTheme: InputDecorationTheme(
+        inputDecorationTheme: InputDecorationThemeData(
           filled: true,
           fillColor: const Color(0xFF101016),
           border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
