@@ -11,6 +11,9 @@ import 'package:webview_flutter/webview_flutter.dart';
 
 void main() => runApp(const VideoBoxApp());
 
+// اسم بديل حتى يتوافق الكود مع قالب الاختبار الافتراضي في Flutter.
+typedef MyApp = VideoBoxApp;
+
 const _gold = Color(0xFFD4AF37);
 const _goldLight = Color(0xFFF5D76E);
 const _bg = Color(0xFF0B0B0F);
